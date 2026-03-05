@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: bd-dev-denue-farmacias-similares
+Version: 0.1.0
+Summary: Big Data & Development project: DENUE pipeline + geospatial analysis of Farmacias Similares footprint.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.2
+Requires-Dist: pyarrow>=15
+Requires-Dist: requests>=2.32
+Requires-Dist: tenacity>=9.0
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: tqdm>=4.66
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: geopandas>=0.14
+Requires-Dist: shapely>=2.0
+Requires-Dist: pyproj>=3.6
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: statsmodels>=0.14
+Requires-Dist: linearmodels>=6.0
+Requires-Dist: jupyterlab>=4.2
+Provides-Extra: dev
+Requires-Dist: ruff>=0.5; extra == "dev"
+Requires-Dist: pytest>=8.2; extra == "dev"
+Requires-Dist: pre-commit>=3.7; extra == "dev"
